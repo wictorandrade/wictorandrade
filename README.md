@@ -1,6 +1,6 @@
 <!-- Banner with your GitHub avatar -->
 <p align="center">
-  <img src="[https://avatars.githubusercontent.com/u/wictor-andrade?v=4](https://github.com/Wictor-Andrade.png)" width="120" style="border-radius:50%" alt="Wictor Andrade Avatar"/>
+  <img src="https://github.com/Wictor-Andrade.png" width="120" style="border-radius:50%" alt="Wictor Andrade Avatar"/>
 </p>
 
 <h2 align="center">Hi there, I'm Wictor Andrade 👋</h2>
