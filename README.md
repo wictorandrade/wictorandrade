@@ -10,7 +10,7 @@
   <a href="https://www.linkedin.com/in/wictorandrade/"><img src="https://img.shields.io/badge/LinkedIn-0077FF?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://wictorandrade.dev"><img src="https://img.shields.io/badge/wictorandrade.dev-030303?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"/></a>
   <a href="https://souzs.com"><img src="https://img.shields.io/badge/souzs.com-0077FF?style=for-the-badge&logoColor=white" alt="Souzs"/></a>
-  <a href="mailto:wictor.andrade.dev@gmail.com"><img src="https://img.shields.io/badge/Email-030303?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="mailto:wictor.andrade@souzs.com"><img src="https://img.shields.io/badge/Email-030303?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   <img src="https://komarev.com/ghpvc/?username=wictorandrade&style=for-the-badge&color=0077FF&label=VIEWS" alt="Profile views"/>
 </p>
 
