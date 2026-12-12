@@ -64,10 +64,10 @@ const wictor = {
 </picture>
 
 <p align="center">
-  <a href="https://github.com/wictorandrade/ecoa-backend"><img src="https://github-readme-stats.vercel.app/api/pin/?username=wictorandrade&repo=ecoa-backend&bg_color=030303&title_color=0077FF&icon_color=0077FF&text_color=A3A3A3&border_color=1f1f1f&border_radius=12&description_lines_count=2" width="49%" alt="ecoa-backend"/></a>
-  <a href="https://github.com/wictorandrade/ecoa-app"><img src="https://github-readme-stats.vercel.app/api/pin/?username=wictorandrade&repo=ecoa-app&bg_color=030303&title_color=0077FF&icon_color=0077FF&text_color=A3A3A3&border_color=1f1f1f&border_radius=12&description_lines_count=2" width="49%" alt="ecoa-app"/></a>
-  <a href="https://github.com/wictorandrade/react-spotify"><img src="https://github-readme-stats.vercel.app/api/pin/?username=wictorandrade&repo=react-spotify&bg_color=030303&title_color=0077FF&icon_color=0077FF&text_color=A3A3A3&border_color=1f1f1f&border_radius=12&description_lines_count=2" width="49%" alt="react-spotify"/></a>
-  <a href="https://github.com/wictorandrade/ama-go-backend"><img src="https://github-readme-stats.vercel.app/api/pin/?username=wictorandrade&repo=ama-go-backend&bg_color=030303&title_color=0077FF&icon_color=0077FF&text_color=A3A3A3&border_color=1f1f1f&border_radius=12&description_lines_count=2" width="49%" alt="ama-go-backend"/></a>
+  <a href="https://github.com/wictorandrade/ecoa"><img src="./assets/project-ecoa.svg" width="49%" alt="ecoa"/></a>
+  <a href="https://github.com/wictorandrade/react-spotify"><img src="./assets/project-react-spotify.svg" width="49%" alt="react-spotify"/></a>
+  <a href="https://github.com/wictorandrade/ama-go-backend"><img src="./assets/project-ama-go-backend.svg" width="49%" alt="ama-go-backend"/></a>
+  <a href="https://github.com/wictorandrade/PerceptonSingleLayer"><img src="./assets/project-perceptonsinglelayer.svg" width="49%" alt="PerceptonSingleLayer"/></a>
 </p>
 
 <picture>
