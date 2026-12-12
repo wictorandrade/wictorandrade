@@ -3,6 +3,10 @@
 </a>
 
 <p align="center">
+  <b>🇺🇸 English</b> &nbsp;·&nbsp; <a href="https://github.com/wictorandrade/wictorandrade/blob/main/README.pt-BR.md">🇧🇷 Português</a>
+</p>
+
+<p align="center">
   <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Cabin&weight=600&size=22&duration=3200&pause=900&color=0077FF&center=true&vCenter=true&width=620&lines=Software+Engineer+%40+Souzs;Software+Engineering+that+Scales.;NestJS+%2B+React+%2B+Next.js;Home+lab+%26+self-hosting+enthusiast" alt="Typing SVG"/></a>
 </p>
 
@@ -56,18 +60,6 @@ const wictor = {
   <img src="https://skillicons.dev/icons?i=docker,linux,git,github&perline=4" alt="Infra"/>
   <br/>
   <img src="https://skillicons.dev/icons?i=cs,java,php,c,cpp,py,go&perline=7" alt="Other languages"/>
-</p>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/title-projects-dark.svg">
-  <img src="./assets/title-projects-light.svg" width="100%" alt="Featured projects">
-</picture>
-
-<p align="center">
-  <a href="https://github.com/wictorandrade/ecoa"><img src="./assets/project-ecoa.svg" width="49%" alt="ecoa"/></a>
-  <a href="https://github.com/wictorandrade/react-spotify"><img src="./assets/project-react-spotify.svg" width="49%" alt="react-spotify"/></a>
-  <a href="https://github.com/wictorandrade/ama-go-backend"><img src="./assets/project-ama-go-backend.svg" width="49%" alt="ama-go-backend"/></a>
-  <a href="https://github.com/wictorandrade/PerceptonSingleLayer"><img src="./assets/project-perceptonsinglelayer.svg" width="49%" alt="PerceptonSingleLayer"/></a>
 </p>
 
 <picture>
