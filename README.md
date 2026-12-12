@@ -3,7 +3,7 @@
 </a>
 
 <p align="center">
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Cabin&weight=600&size=22&duration=3200&pause=900&color=0077FF&center=true&vCenter=true&width=620&lines=Software+Engineer+%40+Souzs;Engenharia+de+Software+que+Escala.;NestJS+%2B+React+%2B+Next.js;Home+lab+%26+self-hosting+enthusiast" alt="Typing SVG"/></a>
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Cabin&weight=600&size=22&duration=3200&pause=900&color=0077FF&center=true&vCenter=true&width=620&lines=Software+Engineer+%40+Souzs;Software+Engineering+that+Scales.;NestJS+%2B+React+%2B+Next.js;Home+lab+%26+self-hosting+enthusiast" alt="Typing SVG"/></a>
 </p>
 
 <p align="center">
@@ -17,7 +17,7 @@
 <br/>
 
 <a href="https://souzs.com">
-  <img src="./assets/souzs.svg" width="100%" alt="Currently building at Souzs. Engenharia de Software que Escala."/>
+  <img src="./assets/souzs.svg" width="100%" alt="Currently building at Souzs. Software Engineering that Scales."/>
 </a>
 
 <br/><br/>
@@ -37,6 +37,13 @@ const wictor = {
   motto: "Always learning, always building.",
 };
 ```
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/title-education-dark.svg">
+  <img src="./assets/title-education-light.svg" width="100%" alt="Education">
+</picture>
+
+<img src="./assets/education.svg" width="100%" alt="Education: Bachelor of Software Engineering, UniCesumar"/>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/title-stack-dark.svg">
