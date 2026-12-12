@@ -3,7 +3,11 @@
 </a>
 
 <p align="center">
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Cabin&weight=600&size=22&duration=3200&pause=900&color=0077FF&center=true&vCenter=true&width=620&lines=Software+Engineer+%40+Souzs;Engenharia+de+Software+que+Escala.;NestJS+%2B+React+%2B+Next.js;Home+lab+%26+self-hosting+enthusiast" alt="Typing SVG"/></a>
+  <b>🇺🇸 English</b> &nbsp;·&nbsp; <a href="https://github.com/wictorandrade/wictorandrade/blob/main/README.pt-BR.md">🇧🇷 Português</a>
+</p>
+
+<p align="center">
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Cabin&weight=600&size=22&duration=3200&pause=900&color=0077FF&center=true&vCenter=true&width=620&lines=Software+Engineer+%40+Souzs;Software+Engineering+that+Scales.;NestJS+%2B+React+%2B+Next.js;Home+lab+%26+self-hosting+enthusiast" alt="Typing SVG"/></a>
 </p>
 
 <p align="center">
@@ -17,7 +21,7 @@
 <br/>
 
 <a href="https://souzs.com">
-  <img src="./assets/souzs.svg" width="100%" alt="Currently building at Souzs. Engenharia de Software que Escala."/>
+  <img src="./assets/souzs.svg" width="100%" alt="Currently building at Souzs. Software Engineering that Scales."/>
 </a>
 
 <br/><br/>
@@ -39,6 +43,13 @@ const wictor = {
 ```
 
 <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/title-education-dark.svg">
+  <img src="./assets/title-education-light.svg" width="100%" alt="Education">
+</picture>
+
+<img src="./assets/education.svg" width="100%" alt="Education: Bachelor of Software Engineering, UniCesumar"/>
+
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/title-stack-dark.svg">
   <img src="./assets/title-stack-light.svg" width="100%" alt="Tech stack">
 </picture>
@@ -49,18 +60,6 @@ const wictor = {
   <img src="https://skillicons.dev/icons?i=docker,linux,git,github&perline=4" alt="Infra"/>
   <br/>
   <img src="https://skillicons.dev/icons?i=cs,java,php,c,cpp,py,go&perline=7" alt="Other languages"/>
-</p>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/title-projects-dark.svg">
-  <img src="./assets/title-projects-light.svg" width="100%" alt="Featured projects">
-</picture>
-
-<p align="center">
-  <a href="https://github.com/wictorandrade/ecoa-backend"><img src="https://github-readme-stats.vercel.app/api/pin/?username=wictorandrade&repo=ecoa-backend&bg_color=030303&title_color=0077FF&icon_color=0077FF&text_color=A3A3A3&border_color=1f1f1f&border_radius=12&description_lines_count=2" width="49%" alt="ecoa-backend"/></a>
-  <a href="https://github.com/wictorandrade/ecoa-app"><img src="https://github-readme-stats.vercel.app/api/pin/?username=wictorandrade&repo=ecoa-app&bg_color=030303&title_color=0077FF&icon_color=0077FF&text_color=A3A3A3&border_color=1f1f1f&border_radius=12&description_lines_count=2" width="49%" alt="ecoa-app"/></a>
-  <a href="https://github.com/wictorandrade/react-spotify"><img src="https://github-readme-stats.vercel.app/api/pin/?username=wictorandrade&repo=react-spotify&bg_color=030303&title_color=0077FF&icon_color=0077FF&text_color=A3A3A3&border_color=1f1f1f&border_radius=12&description_lines_count=2" width="49%" alt="react-spotify"/></a>
-  <a href="https://github.com/wictorandrade/ama-go-backend"><img src="https://github-readme-stats.vercel.app/api/pin/?username=wictorandrade&repo=ama-go-backend&bg_color=030303&title_color=0077FF&icon_color=0077FF&text_color=A3A3A3&border_color=1f1f1f&border_radius=12&description_lines_count=2" width="49%" alt="ama-go-backend"/></a>
 </p>
 
 <picture>
