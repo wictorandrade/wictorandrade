@@ -59,8 +59,8 @@ const wictor = {
 <p align="center">
   <a href="https://github.com/wictorandrade/ecoa-backend"><img src="https://github-readme-stats.vercel.app/api/pin/?username=wictorandrade&repo=ecoa-backend&bg_color=030303&title_color=0077FF&icon_color=0077FF&text_color=A3A3A3&border_color=1f1f1f&border_radius=12&description_lines_count=2" width="49%" alt="ecoa-backend"/></a>
   <a href="https://github.com/wictorandrade/ecoa-app"><img src="https://github-readme-stats.vercel.app/api/pin/?username=wictorandrade&repo=ecoa-app&bg_color=030303&title_color=0077FF&icon_color=0077FF&text_color=A3A3A3&border_color=1f1f1f&border_radius=12&description_lines_count=2" width="49%" alt="ecoa-app"/></a>
-  <a href="https://github.com/wictorandrade/phamarcy-backend"><img src="https://github-readme-stats.vercel.app/api/pin/?username=wictorandrade&repo=phamarcy-backend&bg_color=030303&title_color=0077FF&icon_color=0077FF&text_color=A3A3A3&border_color=1f1f1f&border_radius=12&description_lines_count=2" width="49%" alt="phamarcy-backend"/></a>
-  <a href="https://github.com/wictorandrade/PerceptonSingleLayer"><img src="https://github-readme-stats.vercel.app/api/pin/?username=wictorandrade&repo=PerceptonSingleLayer&bg_color=030303&title_color=0077FF&icon_color=0077FF&text_color=A3A3A3&border_color=1f1f1f&border_radius=12&description_lines_count=2" width="49%" alt="PerceptonSingleLayer"/></a>
+  <a href="https://github.com/wictorandrade/react-spotify"><img src="https://github-readme-stats.vercel.app/api/pin/?username=wictorandrade&repo=react-spotify&bg_color=030303&title_color=0077FF&icon_color=0077FF&text_color=A3A3A3&border_color=1f1f1f&border_radius=12&description_lines_count=2" width="49%" alt="react-spotify"/></a>
+  <a href="https://github.com/wictorandrade/ama-go-backend"><img src="https://github-readme-stats.vercel.app/api/pin/?username=wictorandrade&repo=ama-go-backend&bg_color=030303&title_color=0077FF&icon_color=0077FF&text_color=A3A3A3&border_color=1f1f1f&border_radius=12&description_lines_count=2" width="49%" alt="ama-go-backend"/></a>
 </p>
 
 <picture>
@@ -69,7 +69,7 @@ const wictor = {
 </picture>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=wictorandrade&show_icons=true&include_all_commits=true&bg_color=030303&title_color=0077FF&icon_color=0077FF&text_color=A3A3A3&border_color=1f1f1f&border_radius=12" height="170" alt="GitHub stats"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=wictorandrade&show_icons=true&hide_rank=true&include_all_commits=true&bg_color=030303&title_color=0077FF&icon_color=0077FF&text_color=A3A3A3&border_color=1f1f1f&border_radius=12" height="170" alt="GitHub stats"/>
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=wictorandrade&layout=compact&langs_count=8&bg_color=030303&title_color=0077FF&icon_color=0077FF&text_color=A3A3A3&border_color=1f1f1f&border_radius=12" height="170" alt="Top languages"/>
 </p>
 
